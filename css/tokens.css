@@ -1,0 +1,103 @@
+/* Single source of truth for brand tokens + shared accessibility styles.
+   Loaded first on every page. Do not redeclare --cw-* elsewhere. */
+:root {
+  --cw-blue-dark: #0f5f96;
+  --cw-blue: #1e88c7;
+  --cw-blue-light: #eaf6fc;
+  --cw-accent: #00c2e6;
+  --cw-accent-dark: #00a3c0;
+  --cw-text: #1a1a1a;
+  --cw-text-muted: #526d84;
+  --cw-white: #ffffff;
+  --cw-water-top: #4fb8e8;
+  --cw-water-bottom: #0f5f96;
+  --cw-header-h: 72px;
+  --cw-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skip-link {
+  position: absolute; left: 8px; top: -48px; z-index: 2000;
+  padding: 10px 16px; background: var(--cw-blue-dark); color: var(--cw-white);
+  border-radius: 0 0 8px 8px; font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { top: 0; }
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--cw-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* WCAG AA contrast fixes: dark text on the cyan accent, darker accent for text on white */
+.btn-main, .btn-cta, .mob-tg, .btn-accent, .order-btn { color: #06324f !important; }
+.product-price, .price-big { color: #007a94; }
+.avatar { background: var(--cw-blue-dark) !important; }
+.footer-bottom { opacity: 1 !important; color: #d6e6f2 !important; }
+.product-price { color: #007a94 !important; }
+a.btn { color: #06324f; }
+footer a, .site-header__phones a { display: inline-block; min-height: 24px; line-height: 24px; }
+a[href^="tel:"] { min-height: 24px; }
+
+/* Responsive safety net (320-1920px): no horizontal scroll */
+img, video, embed, object, svg { max-width: 100%; }
+iframe { max-width: 100%; }
+iframe[src*="youtube"], iframe[src*="vimeo"] { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+iframe[src*="google.com/maps"] { width: 100%; }
+.comparison-table, table { max-width: 100%; }
+@media (max-width: 640px) {
+  [style*="min-width"] { min-width: 0 !important; }
+  .footer-grid { grid-template-columns: 1fr !important; }
+  .footer-col { min-width: 0; overflow-wrap: anywhere; }
+  .product-card { box-sizing: border-box; min-width: 0; max-width: 100%; }
+  .product-info { min-width: 0 !important; }
+  [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 1180px) {
+  .header-main { flex-wrap: wrap; justify-content: center; }
+  .site-header__phones { flex-wrap: wrap; justify-content: center; }
+}
+
+/* Touch targets >= 44x44px for navigation, buttons and footer links (inline text links are exempt) */
+.site-nav a, .site-header__phones a, .site-header__logo, .breadcrumbs a, .lang-switch,
+.btn, .btn-cta, .btn-main, .btn-primary, .btn-secondary, .btn-telegram, .mob-call, .mob-tg, .floating-telegram, .scrollup,
+.cw-btn, .article-card, button, input[type="submit"], select, summary {
+  min-height: 44px; box-sizing: border-box;
+}
+.site-nav a, .site-header__phones a, .site-header__logo, .breadcrumbs a, .lang-switch, .btn, .btn-cta, .btn-main, .btn-primary, .btn-secondary,
+.btn-telegram, .mob-call, .mob-tg, .floating-telegram, .cw-btn { display: inline-flex; align-items: center; justify-content: center; }
+.breadcrumbs a { justify-content: flex-start; }
+.footer-col a, footer a { display: flex; align-items: center; min-height: 44px; }
+.footer-bottom a { display: inline-flex; }
+a[href^="tel:"] { min-width: 44px; }
+input:not([type="checkbox"]):not([type="radio"]), textarea { min-height: 44px; box-sizing: border-box; }
+:where(header, footer, nav) a, .logo, .btn, .btn-primary, .btn-secondary, .btn-telegram, button { min-height: 44px !important; min-width: 44px !important; box-sizing: border-box; }
+:where(header, footer, nav) a { display: inline-flex; align-items: center; justify-content: center; }
+footer a, .footer-col a { justify-content: flex-start; }
+.site-nav a { padding-inline: 12px; }
+address a, main a[href^="tel:"], main a[href^="mailto:"], main a[href*="t.me"], main a[href*="google.com/maps"] { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* YouTube click-to-load facade */
+.cw-yt { display: block; max-width: 640px; margin: 16px 0; }
+.cw-yt > a { position: relative; display: block !important; border-radius: 12px; overflow: hidden; background: #000; min-height: 0 !important; }
+.cw-yt img { width: 100%; height: auto; display: block; opacity: .85; transition: opacity .2s; }
+.cw-yt > a:hover img, .cw-yt > a:focus-visible img { opacity: 1; }
+.cw-yt b { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; line-height: 48px; text-align: center; border-radius: 12px; background: #c00; color: #fff; font-size: 22px; }
+.cw-yt-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px; background: rgba(0,0,0,.6); color: #fff; font-size: 14px; }
+iframe[src*="youtube-nocookie"] { width: 100%; max-width: 640px; aspect-ratio: 16/9; height: auto; border: 0; border-radius: 12px; }
+picture { display: contents; }
+
+/* Wide data tables scroll inside themselves instead of widening the page */
+/* tables are wrapped by postprocess.py in .cw-table-wrap */
+.cw-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0; }
+.cw-table-wrap:focus-visible { outline-offset: 2px; }
+.cw-table-wrap > table { margin: 0; min-width: 480px; }
+/* Social links in content: full-size touch targets */
+main a[href*="instagram.com"], main a[href*="facebook.com"], main a[href*="twitter.com"], main a[href*="t.me"] { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Long Russian/Ukrainian words must never widen the page on small screens */
+h1, h2, h3, h4, p, li, td, th, summary, figcaption { overflow-wrap: break-word; }
+h1, h2, h3 { hyphens: auto; }
+.article-container h1 { font-size: clamp(24px, 7.2vw, 32px); }
