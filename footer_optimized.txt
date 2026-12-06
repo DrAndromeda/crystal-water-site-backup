@@ -1,0 +1,42 @@
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-52380797-1', 'auto');
+  ga('send', 'pageview');
+</script>
+
+<script>
+// Native JS scroll-up
+document.addEventListener('DOMContentLoaded', function(){
+  var b = document.querySelector('.scrollup');
+  if(b){
+    window.addEventListener('scroll', function(){ b.style.display = window.scrollY > 100 ? '' : 'none'; });
+    b.addEventListener('click', function(e){ e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
+  }
+});
+</script>
+<a class="scrollup">Наверх</a>
+<div> <a itemprop="url" href="http://crystalwater.kiev.ua"></a></div>
+<div id="footer">
+<div id="footer_center">
+<div id="footer_position" class="category" onclick="location.href='/';">Crystalwater.kiev.ua - доставка питьевой воды.</div>
+<p style="text-align:center; margin-top:10px;">
+  <a href="https://crystalwater.kiev.ua/ua/" style="color:#ffffff; font-size:14px; text-decoration:none;">Переключити мову на українську</a>
+</p>
+<style>
+#cw-telegram-float{position:fixed !important;right:14px !important;bottom:74px !important;width:46px !important;height:46px !important;border-radius:50% !important;background:linear-gradient(180deg,#349fe8,#277fc4)!important;display:flex !important;align-items:center !important;justify-content:center !important;text-decoration:none !important;box-shadow:0 8px 16px rgba(39,127,196,.24)!important;z-index:99999 !important;transition:all .18s ease !important;}
+#cw-telegram-float:hover{transform:translateY(-1px)!important;box-shadow:0 10px 20px rgba(39,127,196,.30)!important;opacity:.98!important;}
+#cw-telegram-float svg{width:21px!important;height:21px!important;fill:#fff!important;}
+@media(max-width:640px){#cw-telegram-float{right:12px!important;bottom:72px!important;}}
+a[href="https://crystalwater.kiev.ua/ua/"],a[href="http://crystalwater.kiev.ua/ua/"],a[href="/ua/"]{display:inline-flex!important;align-items:center!important;padding:10px 16px!important;margin-top:10px!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.24)!important;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04))!important;color:#fff!important;text-decoration:none!important;font:700 13px/1.2 Arial,Helvetica,sans-serif!important;box-shadow:0 8px 18px rgba(0,0,0,.08)!important;transition:all .18s ease!important;}
+a[href="https://crystalwater.kiev.ua/ua/"]:hover,a[href="http://crystalwater.kiev.ua/ua/"]:hover,a[href="/ua/"]:hover{transform:translateY(-1px)!important;border-color:rgba(255,255,255,.36)!important;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.07))!important;color:#fff!important;}
+</style>
+<a href="https://t.me/CrystalWaterBro_bot" target="_blank" rel="noopener" id="cw-telegram-float" aria-label="Telegram bot Crystal Water">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.04 15.47 8.66 20.8c.54 0 .77-.23 1.05-.5l2.53-2.42 5.24 3.84c.96.53 1.64.25 1.9-.89l3.44-16.12c.31-1.45-.52-2.01-1.46-1.66L1.14 10.86c-1.38.54-1.36 1.31-.23 1.66l5.17 1.61L18.1 6.6c.57-.38 1.09-.17.67.21z"/></svg>
+</a>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"crystalwater.kiev.ua","image":"https://crystalwater.kiev.ua/assets/images/pompa.png","@id":"https://crystalwater.kiev.ua/","url":"https://crystalwater.kiev.ua/","telephone":"+380637886880","address":{"@type":"PostalAddress","streetAddress":"ул. Кооперативная, 3 А","addressLocality":"Бровары","addressCountry":"UA","postalCode":"07400"},"geo":{"@type":"GeoCoordinates","latitude":50.511244,"longitude":30.804708},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:00","closes":"17:00"}],"priceRange":"\u20B4\u20B4","sameAs":["https://www.facebook.com/crystalwater.kiev.ua","https://www.instagram.com/crystalwater.kiev.ua","https://twitter.com/CrystalWoter"]}
+</script>
+</div></div>
