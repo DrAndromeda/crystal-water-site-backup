@@ -1,6 +1,6 @@
 @charset "UTF-8";
 .entry>p>img{border-radius: 10%}
-.boo2{border-radius: 20px;}
+.boo2{border-radius: 20px}@media only screen and (max-device-width: 640px){.boo2{display: none}}
 .ts1 {
     font-family: Arial;
     font-size: 20px;
@@ -113,4 +113,4 @@ padding-left: 10px;
 }
 
 	
-	
+	/* force rebuild */
