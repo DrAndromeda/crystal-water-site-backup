@@ -6,13 +6,18 @@
       --paper-soft: #eef8ff;
       --line: #8dc3ea;
       --text: #1d4666;
-      --muted: #4b6a83;
+      --muted: #5f7f99;
       --blue: #17a6e3;
       --blue-dark: #0d4d86;
       --green: #1d8b63;
       --shadow: 0 10px 28px rgba(6, 48, 84, 0.16);
       --max: 1160px;
       --radius: 16px;
+      --cw-blue-dark: #0f5f96;
+      --cw-blue: #1e88c7;
+      --cw-accent: #00c2e6;
+      --cw-white: #ffffff;
+      --cw-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
     /* --- COMPACT HEADER --- */
@@ -178,7 +183,6 @@
     a { color: #1f5f9a; text-decoration: none; }
     a:hover { text-decoration: underline; }
     img { max-width: 100%; display: block; }
-    img[width][height] { height: auto; }
     .container { width: min(calc(100% - 28px), var(--max)); margin: 0 auto; }
 
     .utility {
@@ -697,7 +701,7 @@
     }
     .stat-item .label {
       font-size: 13px;
-      color: #4b6a83;
+      color: #5f7f99;
       margin-top: 4px;
     }
 
@@ -822,7 +826,7 @@
       min-height: 46px;
       padding: 0 16px;
       border-radius: 999px;
-      background: #1b6aa5;
+      background: #2fa6e3;
       color: #fff;
       display: inline-flex;
       align-items: center;
