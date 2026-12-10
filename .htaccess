@@ -107,7 +107,7 @@ RewriteCond %{HTTP_ACCEPT} image/webp
 RewriteCond %{DOCUMENT_ROOT}/$1.webp -f [NC]
 RewriteRule ^(assets/images/.+)\.(png|jpe?g)$ $1.webp [NC,T=image/webp]
 
-RewriteRule ^$ index.html [L]
+# Kim 2026-12-10 17:37: root = MODX main version (resource 1, template Home); static canon kept at /index-canon071ceec.html backup on server
 # MODX routing
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
