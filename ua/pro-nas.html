@@ -124,6 +124,7 @@ img{max-width:100%;height:auto;display:block}
 .breadcrumbs{max-width:1200px;margin:0 auto;padding:8px 20px}.hero-inner{min-height:auto!important;padding:40px 20px!important}
 @media(max-width:768px){.header-main{flex-direction:column!important;gap:0px!important;padding:4px 8px!important}.site-header__phones{flex-direction:column!important;gap:0px!important;align-items:center!important}.site-nav{order:1!important;overflow-x:auto!important;white-space:nowrap!important;-webkit-overflow-scrolling:touch}.site-header__phones a{font-size:12px!important;padding:0px 4px!important;line-height:1.1!important;min-height:0!important}}@media(max-width:520px){.site-header__logo{font-size:14px!important}.site-header__phones a{font-size:10px!important;padding:2px 4px!important}}</style>
 <link rel="stylesheet" href="../css/b/b16bcfe849.min.css">
+<link rel="stylesheet" href="../css/b/ua-unified-v2.min.css?v=20261210ua2">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -246,8 +247,13 @@ img{max-width:100%;height:auto;display:block}
 .cw-steps li{counter-increment:step;padding:14px 16px 14px 48px;background:#f0f6fc;border-radius:10px;margin:8px 0;position:relative;text-align:left;font-size:15px;color:#1a3c59}
 .cw-steps li::before{content:counter(step);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--cw-accent,#00c2e6);color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .cw-steps li strong{display:block;font-size:16px;color:var(--cw-blue-dark,#0f5f96);margin-bottom:2px}
+
+/* === CW text containment (2026-12-10): keep cw-block text in the content column, like .about-container === */
+main>.cw-block{max-width:1000px;margin-inline:auto;padding-inline:20px;box-sizing:border-box}
+main>.cw-block>p{max-width:760px;margin-inline:auto}
+main>p{max-width:760px;margin:16px auto;padding-inline:20px;box-sizing:border-box}
 </style>
-<body class="has-mobile-order-bar">
+<body class="has-mobile-order-bar ua-unified">
 <a class="skip-link" href="#main">Перейти до вмісту</a>
 
   <header class="site-header">
@@ -261,6 +267,7 @@ img{max-width:100%;height:auto;display:block}
           <li><a href="articles.html">Статті</a></li>
           
           <li class="is-active"><a href="pro-nas.html">Контакти</a></li>
+          <li><a href="https://crystalwater.kiev.ua/" class="lang-switch" title="Русская версия">RU</a></li>
           </ul>
       </nav>
       <div class="site-header__phones">
@@ -333,7 +340,7 @@ img{max-width:100%;height:auto;display:block}
   <li><strong>Отримайте воду</strong>Доставка додому або в офіс у Броварах і Києві, зокрема після 20:00.</li>
   <li><strong>Замовляйте знову</strong>Повторне замовлення — тим самим способом, без повторної застави.</li>
 </ol></section>
-<p style="margin-top:12px;">Замовте воду просто зараз — і переконайтесь у якості нашого сервісу. Ми доставляємо воду в Бровари, Київ і найближчі населені пункти щодня, без вихідних. Для нових клієнтів діє спеціальна пропозиція: перша доставка зі знижкою при замовленні від 3 бутлів. Телефонуйте, пишіть у Telegram або залишайте заявку — і ми зв’яжемося з вами найближчим часом. Crystal Water — ваш надійний партнер із доставки чистої питної води.</p>
+<section class="cw-block"><p style="margin-top:12px;">Замовте воду просто зараз — і переконайтесь у якості нашого сервісу. Ми доставляємо воду в Бровари, Київ і найближчі населені пункти щодня, без вихідних. Для нових клієнтів діє спеціальна пропозиція: перша доставка зі знижкою при замовленні від 3 бутлів. Телефонуйте, пишіть у Telegram або залишайте заявку — і ми зв’яжемося з вами найближчим часом. Crystal Water — ваш надійний партнер із доставки чистої питної води.</p></section>
 
 <section class="cw-block cw-faq"><h2>Часті запитання про замовлення</h2>
   <details><summary>Як замовити воду за телефоном?</summary><p>Зателефонуйте за номером +38 (063) 788-68-80 або +38 (063) 530-40-50, назвіть адресу та кількість бутлів (мінімум 2).</p></details>
@@ -372,7 +379,7 @@ img{max-width:100%;height:auto;display:block}
   <li><strong>Швидке оформлення</strong> — заявка через Telegram-бота @CrystalWaterBro_bot обробляється за кілька хвилин.</li>
 </ul>
 <p>Мінімальне замовлення — 2 бутлі об’ємом 19,9 л. Під час першого замовлення потрібно внести заставу за бутлі (225 грн за штуку). Під час наступних замовлень ви просто міняєте порожні бутлі на повні — без повторної сплати застави. Замовлення приймаються щодня з 08:00 до 20:00 у будні та з 09:00 до 17:00 у вихідні.</p></section>
-<p>Crystal Water — це не просто доставка води. Ми пропонуємо комплексне обслуговування: від консультації щодо вибору обладнання (помпа або кулер) до регулярних постачань води за зручним графіком. Наші клієнти — це мешканці Броварів і Києва, офісні центри, кафе, ресторани, фітнес-клуби та школи. Ми пишаємося тим, що наш сервіс допомагає людям дбати про своє здоров’я, маючи доступ до чистої питної води без потреби купувати її в магазині. Для постійних клієнтів діють спеціальні умови та знижки за регулярних замовлень. Зв’яжіться з нами будь-яким зручним способом — телефоном, через Telegram або залишивши заявку на сайті — і ми підберемо оптимальний варіант доставки води саме для вас, з урахуванням вашого графіка та потреб. Вода постачається в чистому вигляді, без посередників, напряму з нашого виробництва.</p>
+<section class="cw-block"><p>Crystal Water — це не просто доставка води. Ми пропонуємо комплексне обслуговування: від консультації щодо вибору обладнання (помпа або кулер) до регулярних постачань води за зручним графіком. Наші клієнти — це мешканці Броварів і Києва, офісні центри, кафе, ресторани, фітнес-клуби та школи. Ми пишаємося тим, що наш сервіс допомагає людям дбати про своє здоров’я, маючи доступ до чистої питної води без потреби купувати її в магазині. Для постійних клієнтів діють спеціальні умови та знижки за регулярних замовлень. Зв’яжіться з нами будь-яким зручним способом — телефоном, через Telegram або залишивши заявку на сайті — і ми підберемо оптимальний варіант доставки води саме для вас, з урахуванням вашого графіка та потреб. Вода постачається в чистому вигляді, без посередників, напряму з нашого виробництва.</p></section>
 <!-- /cw:extra -->
 </main>
 <footer class="site-footer">
@@ -415,5 +422,6 @@ img{max-width:100%;height:auto;display:block}
     <a href="tel:+380637886880" class="mob-call">📞 Подзвонити</a>
     <a href="https://t.me/CrystalWaterBro_bot" class="mob-tg">✈️ Telegram</a>
   </div>
+<script>(function(){try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var sel='.cw-block,.article-container h2,.article-container h3,.hero,.cta-block,.info-box,.panel,.guarantee-box,.tech-detail,.price-card,.contact-block';var els=[].slice.call(document.querySelectorAll(sel)).filter(function(el){return el.getBoundingClientRect().top>window.innerHeight*0.92;});if(!els.length||!('IntersectionObserver' in window))return;els.forEach(function(el,i){el.classList.add('reveal');el.style.setProperty('--i',String(i%6));});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});els.forEach(function(el){io.observe(el);});}catch(e){}})();</script>
 </body>
 </html>
