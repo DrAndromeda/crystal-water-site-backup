@@ -2,3 +2,17 @@
 .ua-unified main table{max-width:100%;margin-left:auto;margin-right:auto}
 .ua-unified .cw-table-wrap,.ua-unified .table-responsive{max-width:100%;overflow-x:auto}
 @media(min-width:1024px){.ua-unified main{--cw-content:1140px}}
+
+/* UA contrast harmony: hero/page-head text must not merge with background (Kim 2026-12-13) */
+.ua-unified .hero, .ua-unified .page-head, .ua-unified .hero-inner, .ua-unified .page-hero{background:linear-gradient(180deg,rgba(10,47,78,.88),rgba(10,47,78,.82))}
+.ua-unified .hero h1, .ua-unified .page-head h1, .ua-unified .hero-inner h1, .ua-unified h1{color:#ffffff !important;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.ua-unified .hero p, .ua-unified .page-head p, .ua-unified .breadcrumb, .ua-unified .breadcrumbs{color:#e8f1f8 !important}
+.ua-unified .hero a, .ua-unified .page-head a{color:#bfe3ff !important}
+.ua-unified body.has-mobile-order-bar .site-header a[href^="tel"]{color:#0f5f96}
+
+/* Hero text legibility over photo: dense bottom-up dark gradient + shadow */
+.ua-unified .hero::before, .ua-unified .hero-inner::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,54,.35) 0%,rgba(6,32,54,.72) 55%,rgba(6,32,54,.92) 100%);pointer-events:none}
+.ua-unified .hero>* , .ua-unified .hero-inner>*{position:relative;z-index:1}
+.ua-unified .hero{position:relative}
+.ua-unified .hero h1{text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.ua-unified .hero .accent, .ua-unified .hero .text-accent{color:#7dd3fc !important}
