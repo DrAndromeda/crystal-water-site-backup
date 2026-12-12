@@ -16,3 +16,11 @@
 .ua-unified .hero{position:relative}
 .ua-unified .hero h1{text-shadow:0 2px 10px rgba(0,0,0,.55)}
 .ua-unified .hero .accent, .ua-unified .hero .text-accent{color:#7dd3fc !important}
+
+/* UA zones from Kim screenshots (2026-12-13): hero, composition table, certificates */
+.ua-unified .hero::before{background:linear-gradient(180deg,rgba(6,32,54,.55) 0%,rgba(6,32,54,.82) 60%,rgba(6,32,54,.94) 100%) !important}
+.ua-unified .hero h1{color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.6) !important}
+.ua-unified .hero p{color:#eaf4fb !important;text-shadow:0 1px 6px rgba(0,0,0,.5) !important}
+.ua-unified .composition-table,.ua-unified .sostav-table,.ua-unified table.composition{background:rgba(6,32,54,.88) !important;color:#eaf4fb !important}
+.ua-unified .composition-table td,.ua-unified .composition-table th,.ua-unified .sostav-table td,.ua-unified .sostav-table th{color:#eaf4fb !important}
+.ua-unified .cert-caption,.ua-unified .certificate-caption,.ua-unified figcaption{color:#334155 !important;background:rgba(255,255,255,.92);padding:6px 10px;border-radius:8px}
