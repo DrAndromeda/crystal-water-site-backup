@@ -149,3 +149,10 @@ div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;backgr
   div#menu_site ul.joomla-nav{flex-wrap:wrap;justify-content:center}
   div#menu_site ul.joomla-nav li a{font-size:10px !important;padding:5px 8px !important}
 }
+
+/* Mobile containment for legacy fixed-width wrappers (Kim 2026-12-13) */
+@media (max-width:768px){
+  div#main_center, div#header, div#menu_site{width:auto !important;max-width:100% !important}
+  div#menu_site{float:none !important}
+  body{overflow-x:hidden}
+}
