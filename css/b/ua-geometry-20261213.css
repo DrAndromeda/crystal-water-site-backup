@@ -29,3 +29,15 @@
 .ua-unified .site-nav a{background:rgba(255,255,255,.12) !important;border:1px solid rgba(255,255,255,.35) !important;color:#fff !important;border-radius:999px !important}
 .ua-unified .site-nav a:hover{background:#00c2e6 !important;color:#06324f !important;border-color:#00c2e6 !important}
 .ua-unified .lang-switch a, .ua-unified .drawer-lang a, .ua-unified a[href*="/ua/"], .ua-unified a[href$="../index.html"]{background:transparent !important;border:0 !important;color:#38bdf8 !important;font-weight:800}
+
+/* UA header unified radius (Kim 2026-12-13): all menu pills 999px everywhere */
+.ua-unified .site-nav a, .site-nav a{border-radius:999px !important}
+
+/* UA header canonical (Kim 2026-12-13): same header form everywhere */
+.site-header .site-nav a{border-radius:999px !important}
+.site-header .header-main{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+@media (max-width:768px){
+  .site-header .header-main{flex-direction:column;align-items:center;gap:8px;padding:10px 12px}
+  .site-header .site-nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+  .site-header .site-header__phones{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+}
