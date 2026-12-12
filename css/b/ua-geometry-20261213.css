@@ -1,0 +1,4 @@
+/* UA geometry harmony (skill broservice-sitewide-change §5): tables inside content column */
+.ua-unified main table{max-width:100%;margin-left:auto;margin-right:auto}
+.ua-unified .cw-table-wrap,.ua-unified .table-responsive{max-width:100%;overflow-x:auto}
+@media(min-width:1024px){.ua-unified main{--cw-content:1140px}}
