@@ -113,4 +113,39 @@ padding-left: 10px;
 }
 
 	
-	/* force rebuild */
+	}
+/* force rebuild */
+
+/* CW RU unified menu (Kim 2026-12-13): one pill form like BroService; UA switcher letters only */
+div#menu_site ul.joomla-nav li a, div#menu_site ul li a{
+  display:inline-flex !important;align-items:center;height:auto !important;line-height:1.2 !important;
+  padding:8px 14px !important;margin:0 4px;border-radius:999px !important;
+  background:rgba(56,189,248,.14) !important;border:1px solid rgba(56,189,248,.45) !important;
+  color:#06324f !important;font-size:12px !important;font-weight:700 !important;text-transform:uppercase;
+  text-decoration:none !important;transition:background .18s,color .18s,border-color .18s;
+}
+div#menu_site ul.joomla-nav li a:hover, div#menu_site ul li a:hover{background:#1e88c7 !important;color:#fff !important;border-color:#0f5f96 !important}
+div#menu_site ul.joomla-nav li#current a, div#menu_site ul li#current a{background:#1e88c7 !important;color:#fff !important;border-color:#0f5f96 !important}
+div#menu_site{background:transparent !important;border:0 !important;height:auto !important}
+div#menu_site ul, div#menu_site ul.joomla-nav{display:flex;align-items:center;gap:2px;height:auto !important}
+div#menu_site ul li, div#menu_site ul.joomla-nav li{background:none !important;float:none !important;height:auto !important}
+/* UA switcher: blue letters only, no pill plate */
+div#menu_site .item-lang a, div#menu_site li.item-lang a, a[href$="/ua/"]{
+  background:transparent !important;border:0 !important;border-radius:0 !important;
+  color:#38bdf8 !important;font-weight:800 !important;padding:8px 10px !important;
+}
+div#menu_site .item-lang a:hover, a[href$="/ua/"]:hover{color:#0f5f96 !important;background:transparent !important}
+@media (max-width:768px){
+  div#menu_site ul.joomla-nav li a, div#menu_site ul li a{padding:6px 10px !important;font-size:11px !important;margin:0 2px}
+}
+
+/* UA switcher letters only — final override (Kim 2026-12-13) */
+div#menu_site ul.joomla-nav li.item-lang a{
+  background:transparent !important;border:0 !important;border-radius:0 !important;
+  color:#38bdf8 !important;font-weight:800 !important;padding:8px 10px !important;
+}
+div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;background:transparent !important}
+@media (max-width:768px){
+  div#menu_site ul.joomla-nav{flex-wrap:wrap;justify-content:center}
+  div#menu_site ul.joomla-nav li a{font-size:10px !important;padding:5px 8px !important}
+}
