@@ -72,3 +72,11 @@ body .order-box, body .order-band .form-side{
 body .order-box h2, body .order-box h3, body .form-side h2{color:#ffffff !important}
 body .order-box p, body .order-box label{color:#eaf6fc !important}
 body .order-box input, body .order-box select, body .order-box textarea{background:#ffffff !important;color:#1a1a1a !important;border-radius:8px}
+
+/* SEO CTA banner pad (Kim 2026-12-13): white heading on branded dark gradient guaranteed */
+body .seo-cta-banner{
+  background-color:#0f5f96 !important;
+  background-image:linear-gradient(135deg,#0f5f96 0%,#1e88c7 55%,#0f5f96 100%) !important;
+  border-radius:14px !important;
+}
+body .seo-cta-banner h3{color:#ffffff !important;text-shadow:0 1px 6px rgba(0,30,60,.55) !important}
