@@ -24,3 +24,8 @@
 .ua-unified .composition-table,.ua-unified .sostav-table,.ua-unified table.composition{background:rgba(6,32,54,.88) !important;color:#eaf4fb !important}
 .ua-unified .composition-table td,.ua-unified .composition-table th,.ua-unified .sostav-table td,.ua-unified .sostav-table th{color:#eaf4fb !important}
 .ua-unified .cert-caption,.ua-unified .certificate-caption,.ua-unified figcaption{color:#334155 !important;background:rgba(255,255,255,.92);padding:6px 10px;border-radius:8px}
+
+/* CW unified menu + UA letters (Kim 2026-12-13): one pill style; language = blue letters only */
+.ua-unified .site-nav a{background:rgba(255,255,255,.12) !important;border:1px solid rgba(255,255,255,.35) !important;color:#fff !important;border-radius:999px !important}
+.ua-unified .site-nav a:hover{background:#00c2e6 !important;color:#06324f !important;border-color:#00c2e6 !important}
+.ua-unified .lang-switch a, .ua-unified .drawer-lang a, .ua-unified a[href*="/ua/"], .ua-unified a[href$="../index.html"]{background:transparent !important;border:0 !important;color:#38bdf8 !important;font-weight:800}
