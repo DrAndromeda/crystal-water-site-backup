@@ -156,3 +156,11 @@ div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;backgr
   div#menu_site{float:none !important}
   body{overflow-x:hidden}
 }
+
+@media (max-width:1024px){
+  div#news_and_articles, div#footer_center, div#Contacts, div#footer_position, div#menu_site ul.joomla-nav{
+    width:auto !important;max-width:100% !important;float:none !important;margin-left:0 !important;margin-right:0 !important;
+  }
+  div#Contacts a.tel, div#Contacts p, div.cont_i, div.cont_f{max-width:100% !important}
+  div#footer_center img, div#news_and_articles img{max-width:100% !important;height:auto !important}
+}
