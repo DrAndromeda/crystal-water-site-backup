@@ -78,7 +78,7 @@ div#bottle1:hover,div#bottle2:hover,div#bottle3:hover{color:#000}div#bottle1{mar
 a.readmorebottle:hover{background:#fec54d}.leftimg{float:left;margin:0 17px 7px 0}.rightimg{float:right;margin:7px 0 7px 7px}div#cont_f{font-size:15pt;color:#222;font-family:arial,helvetica,sans-serif}.cont_t{text-transform:uppercase;border-bottom:1px solid #ddd;color:#000;text-align:center;padding-bottom:10px;font-size:14px;font-weight:bold}.cont_i{font-size:30px;font-weight:normal;line-height:100%;margin-bottom:10px;font-family:'Open Sans',Arial,sans-serif}.linkblock{cursor:pointer}
 a{text-decoration:none;color:#000}.zak{color:#8a8a8a;text-transform:uppercase;font-size:16px;text-align:center;padding-bottom:5px;border-bottom:1px solid #8a8a8a}.entry{padding:10px 0 5px;clear:both}.post{padding:0 0 10px 0;clear:both;overflow:hidden}@media only screen and (max-device-width:480px){.breadcrumbs{font-size:38%;}.jn{font-size:45%!important;}div#footer_position{font-size:40px;}h1 {
 		font-size: 45px;}.ju{display:none;}.cont_t{font-size:24px}a.readmorebottle{font-size:24px}.p8 {margin:80px;padding:70px;}.zak{font-size:18px}div#footer_center{font-size:18px}@media only screen and (min-device-width:320px) and (max-device-width :480px){.item-page{margin:0% 0% 0% 0%;}.cont_i{font-size:40px}
-.cont_t{font-size:25px}a.readmorebottle{font-size:34px}.zak{font-size:28px}div#footer_center{font-size:38px}div#cont_f{font-size:23px}div#content{font-size:32px}}
+.cont_t{font-size:25px}a.readmorebottle{font-size:34px}.zak{font-size:28px}div#footer_center{font-size:38px}div#cont_f{font-size:23px}div#content{font-size:32px}}}
 
 .news {padding:0; margin:0 0 15px 0;}
 .news h2 {padding:0px; margin:0px; border:none;}
@@ -113,59 +113,105 @@ padding-left: 10px;
 }
 
 	
-	}
-/* force rebuild */
+	/* force rebuild */
 
-/* CW RU unified menu (Kim 2026-12-13): one pill form like BroService; UA switcher letters only */
-div#menu_site ul.joomla-nav li a, div#menu_site ul li a{
-  display:inline-flex !important;align-items:center;height:auto !important;line-height:1.2 !important;
-  padding:8px 14px !important;margin:0 4px;border-radius:999px !important;
-  background:rgba(56,189,248,.14) !important;border:1px solid rgba(56,189,248,.45) !important;
-  color:#06324f !important;font-size:12px !important;font-weight:700 !important;text-transform:uppercase;
-  text-decoration:none !important;transition:background .18s,color .18s,border-color .18s;
-}
-div#menu_site ul.joomla-nav li a:hover, div#menu_site ul li a:hover{background:#1e88c7 !important;color:#fff !important;border-color:#0f5f96 !important}
-div#menu_site ul.joomla-nav li#current a, div#menu_site ul li#current a{background:#1e88c7 !important;color:#fff !important;border-color:#0f5f96 !important}
-div#menu_site{background:transparent !important;border:0 !important;height:auto !important}
-div#menu_site ul, div#menu_site ul.joomla-nav{display:flex;align-items:center;gap:2px;height:auto !important}
-div#menu_site ul li, div#menu_site ul.joomla-nav li{background:none !important;float:none !important;height:auto !important}
-/* UA switcher: blue letters only, no pill plate */
-div#menu_site .item-lang a, div#menu_site li.item-lang a, a[href$="/ua/"]{
-  background:transparent !important;border:0 !important;border-radius:0 !important;
-  color:#38bdf8 !important;font-weight:800 !important;padding:8px 10px !important;
-}
-div#menu_site .item-lang a:hover, a[href$="/ua/"]:hover{color:#0f5f96 !important;background:transparent !important}
-@media (max-width:768px){
-  div#menu_site ul.joomla-nav li a, div#menu_site ul li a{padding:6px 10px !important;font-size:11px !important;margin:0 2px}
+/* === CW hub previews 2026-12-10: neat 183x140 thumbs on old MODX template === */
+.main_content .post{margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid #dce6ee;overflow:hidden}
+.main_content .post h2{margin:0 0 10px}
+.main_content .post-row{display:flex;gap:16px;align-items:flex-start}
+.main_content .post-thumb{flex:0 0 183px;width:183px;height:140px;display:block;overflow:hidden;border:1px solid #cfdde8;border-radius:6px;background:#f4f8fb;box-shadow:0 1px 4px rgba(0,62,113,.12);text-decoration:none}
+.main_content .post-thumb img.leftimg{float:none!important;display:block;width:183px;height:140px;object-fit:cover;object-position:center;margin:0!important}
+.main_content .post-thumb:hover img.leftimg{opacity:.92}
+.main_content .post-thumb--empty{display:flex;align-items:center;justify-content:center;color:#5b86a3;font-weight:700;font-size:22px;letter-spacing:.04em}
+.main_content .post-text{flex:1 1 auto;min-width:0}
+.main_content .post-text p{margin-top:0}
+.main_content .post .readmore{clear:both;margin:8px 0 0;text-align:left}
+@media(max-width:640px){.main_content .post-row{flex-direction:column}.main_content .post-thumb{flex-basis:183px}.main_content .post .readmore{padding-left:0!important}}
+/* === end hub previews === */
+
+/* hub2 fix 2026-12-10: thumb wrapper must stay 183x140 block; readmore under post, left */
+.main_content .post .post-thumb{display:block!important;flex:0 0 183px!important;width:183px!important;height:140px!important}
+.main_content .post .readmore{clear:both!important;text-align:left!important;margin:8px 0 0!important;padding-left:201px!important;box-sizing:border-box!important}
+.main_content .post .readmore a{position:static!important;right:auto!important;float:none!important}
+@media(max-width:640px){.main_content .post .readmore{padding-left:0!important}}
+/* hub7 2026-12-10: readmore button under RIGHT edge of text column */
+.main_content .post .readmore{padding-left:0!important;text-align:right!important}
+.main_content .post .readmore a{margin-left:auto!important}
+
+/* tgfix 2026-12-10: restored Telegram float button size (lost in hub rebuild) */
+/* Telegram */
+#cw-telegram-float{
+position:fixed !important;
+right:14px !important;
+bottom:74px !important;
+width:46px !important;
+height:46px !important;
+border-radius:50% !important;
+background:linear-gradient(180deg,#349fe8 0%, #277fc4 100%) !important;
+display:flex !important;
+align-items:center !important;
+justify-content:center !important;
+text-decoration:none !important;
+box-shadow:0 8px 16px rgba(39,127,196,.24) !important;
+z-index:99999 !important;
+transition:all .18s ease !important;
 }
 
-/* UA switcher letters only — final override (Kim 2026-12-13) */
+#cw-telegram-float:hover{
+transform:translateY(-1px) !important;
+box-shadow:0 10px 20px rgba(39,127,196,.30) !important;
+opacity:.98 !important;
+}
+
+#cw-telegram-float svg{
+width:21px !important;
+height:21px !important;
+fill:#fff !important;
+}
+
+@media (max-width:640px){
+#cw-telegram-float{
+right:12px !important;
+bottom:72px !important;
+width:46px !important;
+height:46px !important;
+}
+}
+
+/* existing language switch link to UA */
+a[href="https://crystalwater.kiev.ua/ua/"],
+a[href="http://crystalwater.kiev.ua/ua/"],
+a[href="/ua/"]{
+display:inline-flex !important;
+align-items:center !important;
+justify-content:center !important;
+padding:10px 16px !important;
+margin-top:10px !important;
+border-radius:999px !important;
+border:1px solid rgba(255,255,255,.24) !important;
+background:linear-gradient(180deg,rgba(255,255,255,.10) 0%, rgba(255,255,255,.04) 100%) !important;
+color:#ffffff !important;
+text-decoration:none !important;
+font:700 13px/1.2 Arial,Helvetica,sans-serif !important;
+box-shadow:0 8px 18px rgba(0,0,0,.08) !important;
+transition:all .18s ease !important;
+}
+
+a[href="https://crystalwater.kiev.ua/ua/"]:hover,
+a[href="http://crystalwater.kiev.ua/ua/"]:hover,
+a[href="/ua/"]:hover{
+transform:translateY(-1px) !important;
+border-color:rgba(255,255,255,.36) !important;
+background:linear-gradient(180deg,rgba(255,255,255,.16) 0%, rgba(255,255,255,.07) 100%) !important;
+color:#fff !important;
+text-decoration:none !important;
+}
+/* hub10 2026-12-10: on narrow screens keep readmore button visible at left (old 980px layout) */
+@media(max-width:640px){.main_content .post .readmore{padding-left:0!important;text-align:left!important}.main_content .post .readmore a{margin-left:0!important;margin-right:auto!important}}
+
+/* UA switcher letters only (Kim 2026-12-13): menu stays original, only UKR letters blue */
 div#menu_site ul.joomla-nav li.item-lang a{
   background:transparent !important;border:0 !important;border-radius:0 !important;
-  color:#38bdf8 !important;font-weight:800 !important;padding:8px 10px !important;
+  color:#38bdf8 !important;font-weight:800 !important;
 }
 div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;background:transparent !important}
-@media (max-width:768px){
-  div#menu_site ul.joomla-nav{flex-wrap:wrap;justify-content:center}
-  div#menu_site ul.joomla-nav li a{font-size:10px !important;padding:5px 8px !important}
-}
-
-/* Mobile containment for legacy fixed-width wrappers (Kim 2026-12-13) */
-@media (max-width:768px){
-  div#main_center, div#header, div#menu_site{width:auto !important;max-width:100% !important}
-  div#menu_site{float:none !important}
-  body{overflow-x:hidden}
-}
-
-@media (max-width:1024px){
-  div#news_and_articles, div#footer_center, div#Contacts, div#footer_position, div#menu_site ul.joomla-nav{
-    width:auto !important;max-width:100% !important;float:none !important;margin-left:0 !important;margin-right:0 !important;
-  }
-  div#Contacts a.tel, div#Contacts p, div.cont_i, div.cont_f{max-width:100% !important}
-  div#footer_center img, div#news_and_articles img{max-width:100% !important;height:auto !important}
-}
-
-@media (max-width:480px){
-  div.logo{width:auto !important;max-width:100% !important;height:auto !important}
-  div.logo img{max-width:55vw !important;height:auto !important}
-}
