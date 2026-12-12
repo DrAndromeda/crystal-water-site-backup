@@ -63,3 +63,12 @@ body h3[style*="color: white"], body h3[style*="color:white"]{
 /* lead-in bands / order form headings that are white on light */
 body .order-form h2, body .order-sec h2, body .cta-form h2, body .form-title{color:#0f5f96 !important;text-shadow:none !important}
 body .intro h2, body main h2{color:#0f5f96}
+
+/* Order form pad (Kim 2026-12-13): white form headings on branded dark box */
+body .order-box, body .order-band .form-side{
+  background:#0f5f96 !important;border-radius:14px !important;color:#ffffff !important;
+  padding:18px 20px !important;box-shadow:0 4px 18px rgba(15,95,150,.30);
+}
+body .order-box h2, body .order-box h3, body .form-side h2{color:#ffffff !important}
+body .order-box p, body .order-box label{color:#eaf6fc !important}
+body .order-box input, body .order-box select, body .order-box textarea{background:#ffffff !important;color:#1a1a1a !important;border-radius:8px}
