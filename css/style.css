@@ -164,3 +164,8 @@ div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;backgr
   div#Contacts a.tel, div#Contacts p, div.cont_i, div.cont_f{max-width:100% !important}
   div#footer_center img, div#news_and_articles img{max-width:100% !important;height:auto !important}
 }
+
+@media (max-width:480px){
+  div.logo{width:auto !important;max-width:100% !important;height:auto !important}
+  div.logo img{max-width:55vw !important;height:auto !important}
+}
