@@ -41,3 +41,9 @@
   .site-header .site-nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
   .site-header .site-header__phones{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 }
+
+/* UA header canonical 2 (Kim 2026-12-13): beat page bundles, normalize height */
+body .site-header{padding:0 !important}
+body .site-header .header-main{min-height:72px !important;align-content:center}
+body .site-header .site-nav a{border-radius:999px !important}
+@media (max-width:768px){ body .site-header .header-main{min-height:0 !important} }
