@@ -215,3 +215,12 @@ div#menu_site ul.joomla-nav li.item-lang a{
   color:#38bdf8 !important;font-weight:800 !important;
 }
 div#menu_site ul.joomla-nav li.item-lang a:hover{color:#0f5f96 !important;background:transparent !important}
+
+/* UKR level with menu (Kim 2026-12-13): same line/height as menu items, blue letters */
+div#menu_site ul.joomla-nav li.item-lang{display:flex;align-items:center;height:45px}
+div#menu_site ul.joomla-nav li.item-lang a{
+  display:flex !important;align-items:center;height:45px !important;line-height:45px !important;
+  padding:0 15px !important;background:transparent !important;border:0 !important;border-radius:0 !important;
+  color:#38bdf8 !important;font-weight:800 !important;font-size:11px !important;text-transform:uppercase;
+}
+div#menu_site ul.joomla-nav li.item-lang a:hover{color:#7dd3fc !important;background:transparent !important}
