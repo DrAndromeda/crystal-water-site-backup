@@ -224,3 +224,5 @@ div#menu_site ul.joomla-nav li.item-lang a{
   color:#38bdf8 !important;font-weight:800 !important;font-size:11px !important;text-transform:uppercase;
 }
 div#menu_site ul.joomla-nav li.item-lang a:hover{color:#7dd3fc !important;background:transparent !important}
+
+div#menu_site ul.joomla-nav li.item-lang{margin-top:-5px}
