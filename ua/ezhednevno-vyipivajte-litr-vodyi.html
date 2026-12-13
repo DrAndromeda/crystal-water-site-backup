@@ -112,7 +112,7 @@ body .site-header .site-nav a{color:#ffffff !important}body .hero{background-col
       <a href="index.html" class="site-header__logo">💧 Crystal Water</a>
       <nav class="site-nav" aria-label="Головне меню">
         <ul>
-          <li class="is-active"><a href="index.html">Доставка води</a></li>
+          <li><a href="index.html">Доставка води</a></li>
           <li><a href="tsiny.html">Ціни</a></li>
           <li><a href="tekhnologii-ochystky.html">Технології</a></li>
           <li><a href="articles.html">Статті</a></li>
@@ -247,5 +247,5 @@ body .site-header .site-nav a{color:#ffffff !important}body .hero{background-col
     <a href="https://t.me/CrystalWaterBro_bot" class="mob-tg" target="_blank" rel="noopener">✈️ Telegram</a>
   </div>
 <script>(function(){try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var sel='.cw-block,.article-container h2,.article-container h3,.hero,.cta-block,.info-box,.panel,.guarantee-box,.tech-detail,.price-card,.contact-block';var els=[].slice.call(document.querySelectorAll(sel)).filter(function(el){return el.getBoundingClientRect().top>window.innerHeight*0.92;});if(!els.length||!('IntersectionObserver' in window))return;els.forEach(function(el,i){el.classList.add('reveal');el.style.setProperty('--i',String(i%6));});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});els.forEach(function(el){io.observe(el);});}catch(e){}})();</script>
-<script>/*cw-menu-active*/(function(){var p=location.pathname.replace(/\/+$/,"")||"/";var links=document.querySelectorAll(".site-nav ul li");var best=null,bestLen=-1;links.forEach(function(li){var a=li.querySelector("a");if(!a)return;var h;try{h=new URL(a.getAttribute("href"),location.href).pathname.replace(/\/+$/,"")||"/";}catch(e){return;}var hit=(h==="/ua"?(p==="/ua"||p==="/ua/index.html"):(p===h||p.indexOf(h+"/")===0));if(hit&&h.length>bestLen){best=a;bestLen=h.length;}});if(best){best.classList.add("is-active");best.setAttribute("aria-current","true");}})();</script></body>
+<script>/*cw-menu-active*/(function(){var p=location.pathname.replace(/\/+$/,"")||"/";var links=document.querySelectorAll(".site-nav ul li");var best=null,bestLen=-1;links.forEach(function(li){var a=li.querySelector("a");if(!a)return;var h;try{h=new URL(a.getAttribute("href"),location.href).pathname.replace(/\/+$/,"")||"/";}catch(e){return;}var hit=((h==="/ua"||h==="/ua/index.html")?(p==="/ua"||p==="/ua/index.html"):(p===h||p.indexOf(h+"/")===0||(h==="/ua/articles.html"&&p.indexOf("/ua/articles/")===0)));if(hit&&h.length>bestLen){best=a;bestLen=h.length;}});if(best){best.classList.add("is-active");best.setAttribute("aria-current","true");}})();</script></body>
 </html>
