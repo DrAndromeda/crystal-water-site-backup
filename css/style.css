@@ -232,3 +232,18 @@ div#header, div#header p, div#header a, div#header li, div#header span{color:#ff
 div#menu_site ul.joomla-nav li a{color:#ffffff !important}
 div#menu_site ul.joomla-nav li#current a{color:#08458f !important}
 div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
+
+/* RU menu current readability + mobile containment (Kim 2026-12-13) */
+div#menu_site ul.joomla-nav li, div#menu_site ul.joomla-nav li a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li#current a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li.item-lang, div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
+@media (max-width:1024px){
+  div#main_center, div#header, div#menu_site, div#news_and_articles, div#footer_center, div#Contacts, div#footer_position{
+    width:auto !important;max-width:100% !important;
+  }
+  div#menu_site{float:none !important}
+  div#menu_site ul.joomla-nav{display:flex;flex-wrap:wrap;justify-content:center}
+  div.logo{width:auto !important;max-width:100% !important;height:auto !important}
+  div.logo img{max-width:55vw !important;height:auto !important}
+  body{overflow-x:hidden}
+}
