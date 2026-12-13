@@ -160,3 +160,11 @@ body .article-card, body .articles-grid article, body .articles-grid .card{backg
 body table th{background:#0f5f96 !important;color:#ffffff !important}
 body table td{color:#1a1a1a !important;background:#ffffff !important}
 body table tr:nth-child(even) td{background:#eef6fd !important}
+
+/* UA FINAL3 (Kim 2026-12-13): banner paragraphs white; hero panel text dark on white pad */
+body .seo-cta-banner p, body .seo-cta-banner li, body .seo-cta-banner div{color:#ffffff !important}
+body .hero .panel, body .hero .panel p, body .hero .panel h1, body .hero .panel h2{
+  background:#ffffff !important;color:#123a5c !important;border-radius:12px;
+}
+body .hero .panel p{color:#23435d !important}
+body .hero .panel h1, body .hero .panel h2{color:#0f5f96 !important}
