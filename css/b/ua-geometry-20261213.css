@@ -168,3 +168,7 @@ body .hero .panel, body .hero .panel p, body .hero .panel h1, body .hero .panel 
 }
 body .hero .panel p{color:#23435d !important}
 body .hero .panel h1, body .hero .panel h2{color:#0f5f96 !important}
+
+/* UA FINAL4 (Kim 2026-12-13): phone banner text white; cta chips get dark segment pads */
+body .seo-phone-banner p, body .seo-phone-banner .seo-phone{color:#ffffff !important;text-shadow:0 1px 5px rgba(0,30,60,.5) !important}
+body .seo-cta-banner li{background:#0b4a78 !important;color:#ffffff !important;border-radius:999px !important}
