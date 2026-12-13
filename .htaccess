@@ -9,6 +9,12 @@ RewriteBase /
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+# Kim 2026-12-14: canonical host + UA duplicate redirects (www->apex, /ua/index.html->/ua/, /ua/articles/->/ua/articles.html)
+RewriteCond %{HTTP_HOST} ^www\.crystalwater\.kiev\.ua$ [NC]
+RewriteRule ^ https://crystalwater.kiev.ua%{REQUEST_URI} [R=301,L]
+RewriteRule ^ua/index\.html$ /ua/ [R=301,L]
+RewriteRule ^ua/articles/?$ /ua/articles.html [R=301,L]
+
 
 # CW OPTIMIZATION: Serve compressed JPG for large PNGs
 RewriteCond %{REQUEST_URI} ^/assets/images/sertifikati-kachestva-vodi-Brovari1\.png$
