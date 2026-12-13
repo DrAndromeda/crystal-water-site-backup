@@ -288,3 +288,8 @@ div#bottle1 li, div#bottle2 li, div#bottle3 li{color:#23435d !important}
 div#uslugi p, div#uslugi li{color:#ffffff !important}
 
 p.ts{color:#ffffff !important;font-weight:800}
+
+@media (max-width:768px){
+  div#main_center h1, div#main_center h2, div#main_center h3,
+  div#content h1, div#content h2, div#content h3{overflow-wrap:anywhere !important;word-break:break-word}
+}
