@@ -260,3 +260,10 @@ div.tech7-premium h2, div.tech7-premium h3, div.t7-sec h2, div.t7-sec h3{color:#
 div.tech7-premium p, div.tech7-premium li, div.t7-sec p, div.t7-sec li{color:#eaf6fc !important}
 div.t7-card{background:#103a5c !important;border-radius:12px;padding:12px}
 div.t7-card h3, div.t7-card p, div.t7-card li{color:#ffffff !important;text-shadow:none !important}
+
+/* RU body text darken (Kim 2026-12-13): grey copy to readable ink */
+div#main_center p, div#main_center li, div#content p, div#content li, .item-page p, .item-page li{color:#1f3348 !important}
+@media (max-width:1024px){
+  div#main_center table, div#content table{width:100% !important;max-width:100% !important}
+  div#main_center img, div#content img{max-width:100% !important;height:auto !important}
+}
