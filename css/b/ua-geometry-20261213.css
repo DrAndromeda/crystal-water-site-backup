@@ -151,3 +151,12 @@ body .article-card p, body .article-card .card-text, body .post-card p{color:#23
 body .article-card, body .post-card{background:#ffffff !important}
 body main p{color:#1a1a1a}
 body .seo-benefits li{color:#0f3556 !important}
+
+/* UA text leftovers FINAL2 (Kim 2026-12-13) */
+body .hero p, body .hero li, body .hero span, body .hero div{color:#ffffff !important}
+body .site-header .site-nav li, body .site-header .site-nav li a{color:#ffffff !important}
+body .articles-grid p, body .articles-grid .card-text, body .article-list p, body .cards p{color:#23435d !important}
+body .article-card, body .articles-grid article, body .articles-grid .card{background:#ffffff !important;border:1px solid #dbeafe !important}
+body table th{background:#0f5f96 !important;color:#ffffff !important}
+body table td{color:#1a1a1a !important;background:#ffffff !important}
+body table tr:nth-child(even) td{background:#eef6fd !important}
