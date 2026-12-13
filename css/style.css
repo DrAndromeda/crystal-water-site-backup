@@ -312,3 +312,9 @@ iframe{max-width:100%!important}
   .item-page table.ju>tbody>tr{display:block !important}
   .item-page table.ju>tbody>tr>td{display:block !important;width:100% !important;box-sizing:border-box !important;padding:6px 0 !important}
 }
+
+/* cw-diag-20261214: readable text column on RU pages (was full-bleed 994px at 1024).
+   Cap text measure; full-width tables/media unaffected. */
+@media (max-width:1280px){
+  .main_content{max-width:860px !important;margin-left:auto !important;margin-right:auto !important}
+}
