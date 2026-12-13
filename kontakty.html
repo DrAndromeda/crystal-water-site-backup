@@ -196,15 +196,15 @@ return false;
 </script>
 <script type="text/javascript">
 $(document).ready(function(){
-            $('.video_window').easyModal();
-var path = $(".video_frame iframe")[0].src;
+            if (typeof $.fn.easyModal==='function') { $('.video_window').easyModal(); }
+var _vf=$('.video_frame iframe'); var path = _vf.length?_vf[0].src:'';
             $('#video_window_open').click(function(e){
                 $('.video_window').trigger('openModal');
-                $(".video_frame iframe")[0].src += "&autoplay=1";
+                var _vf2=$(".video_frame iframe"); if(_vf2.length){_vf2[0].src += "&autoplay=1";}
                 e.preventDefault();
             });
             $('#video_window_close').click(function(e){
-$(".video_frame iframe")[0].src = path;
+var _vf3=$(".video_frame iframe"); if(_vf3.length){_vf3[0].src = path;}
                 $('.video_window').trigger('closeModal');
                 e.preventDefault();
             });

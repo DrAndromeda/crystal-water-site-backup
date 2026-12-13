@@ -642,7 +642,7 @@ body.has-mobile-order-bar {
   </footer>
 
   <script>
-    document.getElementById('hamburger').addEventListener('click', function() {
+    var _hb=document.getElementById('hamburger'); if(_hb) _hb.addEventListener('click', function() {
       document.getElementById('nav').classList.toggle('open');
     });
   </script>
