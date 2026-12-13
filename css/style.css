@@ -294,22 +294,9 @@ p.ts{color:#ffffff !important;font-weight:800}
   div#content h1, div#content h2, div#content h3{overflow-wrap:anywhere !important;word-break:break-word}
 }
 
-/* RU sticky header phones (Kim 2026-12-14): header sticks, phones stay visible while scrolling */
-@media (min-width:769px){
-  div#header{position:sticky !important;top:0 !important;z-index:1000 !important}
-}
-@media (max-width:768px){
-  div#header{position:relative !important;z-index:auto !important}
-  div#Contacts a.tel{display:inline-flex !important;align-items:center !important;min-height:44px !important}
-}
-
-/* cw-audit-20261214: responsive embeds + footer wrap */
+/* cw-audit-20261214 functional (kept on design restore): responsive embeds, contained tables, footer wrap */
 iframe{max-width:100%!important}
-@media (max-width:768px){.footer-col{display:flex!important;flex-wrap:wrap!important;gap:6px 14px!important}.footer-col a{flex:0 1 auto!important}}
-
-/* cw-audit-20261214 fix2: contained table scroll + footer link rows wrap */
 .cw-table-wrap{overflow-x:auto!important;max-width:100%!important}
 .cw-table-wrap table{width:max-content;min-width:100%}
-@media (max-width:768px){footer.site-footer div[style*="display:flex"]{flex-wrap:wrap!important}}
-/* cw-audit-20261214 fix3: allow long words/urls to wrap in article body */
 .item-page p,.item-page li,.item-page summary,.item-page td{overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:768px){.footer-col{display:flex!important;flex-wrap:wrap!important;gap:6px 14px!important}.footer-col a{flex:0 1 auto!important}footer.site-footer div[style*="display:flex"]{flex-wrap:wrap!important}}
