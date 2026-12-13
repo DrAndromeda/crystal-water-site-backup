@@ -261,9 +261,19 @@ div.tech7-premium p, div.tech7-premium li, div.t7-sec p, div.t7-sec li{color:#ea
 div.t7-card{background:#103a5c !important;border-radius:12px;padding:12px}
 div.t7-card h3, div.t7-card p, div.t7-card li{color:#ffffff !important;text-shadow:none !important}
 
-/* RU body text darken (Kim 2026-12-13): grey copy to readable ink */
-div#main_center p, div#main_center li, div#content p, div#content li, .item-page p, .item-page li{color:#1f3348 !important}
 @media (max-width:1024px){
   div#main_center table, div#content table{width:100% !important;max-width:100% !important}
   div#main_center img, div#content img{max-width:100% !important;height:auto !important}
+}
+
+/* RU text final (Kim 2026-12-13): scoped darkening only on light content areas */
+div#main_center div#content p, div#main_center div#content li,
+div#content div.item-page p, div#content div.item-page li{color:#1f3348 !important}
+div#header, div#header p, div#header li, div#header a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li, div#menu_site ul.joomla-nav li a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
+div.tech7-premium h2, div.tech7-premium h3, div.tech7-premium p, div.tech7-premium li{color:#ffffff !important}
+@media (max-width:1024px){
+  table{width:100% !important;max-width:100% !important}
+  table td, table th{word-break:break-word}
 }
