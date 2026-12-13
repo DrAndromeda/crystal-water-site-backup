@@ -252,3 +252,11 @@ div#menu_site ul.joomla-nav li.item-lang, div#menu_site ul.joomla-nav li.item-la
   div#menu_site ul.joomla-nav{width:auto !important;max-width:100% !important;height:auto !important}
   div#page_nav{width:auto !important;max-width:100% !important}
 }
+
+/* RU contrast polish (Kim 2026-12-13): price chips + tech7 dark section */
+div#bottle_price li.price, li.price{color:#0f5f96 !important;font-weight:800}
+div.tech7-premium, div.t7-sec{background:#0b2f4d !important;border-radius:14px;padding:18px}
+div.tech7-premium h2, div.tech7-premium h3, div.t7-sec h2, div.t7-sec h3{color:#ffffff !important}
+div.tech7-premium p, div.tech7-premium li, div.t7-sec p, div.t7-sec li{color:#eaf6fc !important}
+div.t7-card{background:#103a5c !important;border-radius:12px;padding:12px}
+div.t7-card h3, div.t7-card p, div.t7-card li{color:#ffffff !important;text-shadow:none !important}
