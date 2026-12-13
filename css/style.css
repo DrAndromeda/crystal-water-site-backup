@@ -293,3 +293,12 @@ p.ts{color:#ffffff !important;font-weight:800}
   div#main_center h1, div#main_center h2, div#main_center h3,
   div#content h1, div#content h2, div#content h3{overflow-wrap:anywhere !important;word-break:break-word}
 }
+
+/* RU sticky header phones (Kim 2026-12-14): header sticks, phones stay visible while scrolling */
+@media (min-width:769px){
+  div#header{position:sticky !important;top:0 !important;z-index:1000 !important}
+}
+@media (max-width:768px){
+  div#header{position:relative !important;z-index:auto !important}
+  div#Contacts a.tel{display:inline-flex !important;align-items:center !important;min-height:44px !important}
+}

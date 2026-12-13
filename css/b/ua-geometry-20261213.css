@@ -172,3 +172,6 @@ body .hero .panel h1, body .hero .panel h2{color:#0f5f96 !important}
 /* UA FINAL4 (Kim 2026-12-13): phone banner text white; cta chips get dark segment pads */
 body .seo-phone-banner p, body .seo-phone-banner .seo-phone{color:#ffffff !important;text-shadow:0 1px 5px rgba(0,30,60,.5) !important}
 body .seo-cta-banner li{background:#0b4a78 !important;color:#ffffff !important;border-radius:999px !important}
+
+/* UA sticky header phones (Kim 2026-12-14): header sticks, phones stay visible while scrolling */
+body .site-header{position:sticky !important;top:0 !important;z-index:1000 !important}
