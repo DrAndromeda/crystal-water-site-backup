@@ -267,13 +267,22 @@ div.t7-card h3, div.t7-card p, div.t7-card li{color:#ffffff !important;text-shad
 }
 
 /* RU text final (Kim 2026-12-13): scoped darkening only on light content areas */
-div#main_center div#content p, div#main_center div#content li,
-div#content div.item-page p, div#content div.item-page li{color:#1f3348 !important}
 div#header, div#header p, div#header li, div#header a{color:#ffffff !important}
 div#menu_site ul.joomla-nav li, div#menu_site ul.joomla-nav li a{color:#ffffff !important}
 div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
-div.tech7-premium h2, div.tech7-premium h3, div.tech7-premium p, div.tech7-premium li{color:#ffffff !important}
 @media (max-width:1024px){
   table{width:100% !important;max-width:100% !important}
   table td, table th{word-break:break-word}
 }
+/* RU safe text (Kim 2026-12-13): white only inside known dark containers */
+div#header p, div#header li, div#header a, div#header span{color:#ffffff !important}
+div#menu_site ul.joomla-nav li a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li#current a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
+div.tech7-premium .t7-card p, div.tech7-premium .t7-card li, div.tech7-premium .t7-card h3{color:#ffffff !important}
+div.tech7-premium .t7-sec p, div.tech7-premium .t7-sec li{color:#eaf6fc !important}
+
+/* RU cards contrast (Kim 2026-12-13): ju table light pad; bottle grey ink darkened; price lines white on dark */
+table.ju, table.ju td, table.ju p, table.ju span{background:#ffffff !important;color:#123a5c !important}
+div#bottle1 li, div#bottle2 li, div#bottle3 li{color:#23435d !important}
+div#uslugi p, div#uslugi li{color:#ffffff !important}
