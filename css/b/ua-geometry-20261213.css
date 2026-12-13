@@ -175,3 +175,65 @@ body .seo-cta-banner li{background:#0b4a78 !important;color:#ffffff !important;b
 
 /* UA sticky header phones (Kim 2026-12-14): header sticks, phones stay visible while scrolling */
 body .site-header{position:sticky !important;top:0 !important;z-index:1000 !important}
+
+/* UA header redesign (Kim 2026-12-14): one clean header system on every UA page.
+   Desktop >=1025px: single row [logo | nav pills | phones stacked right].
+   Tablet 641-1024px: logo+phones row, nav full-width second row (single row of pills).
+   Mobile <=640px: logo centered, phones row (13px), nav pills single scroll row. */
+body .site-header{position:sticky !important;top:0 !important;z-index:1000 !important;padding:0 !important}
+body .site-header .header-main{
+  display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;
+  align-items:center !important;justify-content:space-between !important;
+  max-width:1200px !important;margin:0 auto !important;
+  padding:10px 20px !important;gap:16px !important;min-height:0 !important;
+}
+body .site-header .site-header__logo{
+  order:1 !important;flex:0 0 auto !important;white-space:nowrap !important;
+  font-size:20px !important;font-weight:800 !important;color:#ffffff !important;text-decoration:none !important;
+}
+body .site-header .site-nav{order:2 !important;flex:1 1 auto !important;min-width:0 !important}
+body .site-header .site-nav ul{
+  display:flex !important;flex-wrap:nowrap !important;justify-content:center !important;
+  gap:6px !important;margin:0 !important;padding:0 !important;list-style:none !important;
+}
+body .site-header .site-nav li{list-style:none !important}
+body .site-header .site-nav a{
+  white-space:nowrap !important;color:#ffffff !important;
+  padding:8px 14px !important;border-radius:999px !important;
+  background:rgba(255,255,255,.12) !important;font-size:14px !important;font-weight:600 !important;text-decoration:none !important;
+}
+body .site-header .site-nav a:hover, body .site-header .site-nav a.is-active{
+  background:#ffffff !important;color:#0f5f96 !important;
+}
+body .site-header .site-header__phones{
+  order:3 !important;flex:0 0 auto !important;margin-left:auto !important;
+  display:flex !important;flex-direction:column !important;gap:2px !important;align-items:flex-end !important;
+}
+body .site-header .site-header__phones a{
+  white-space:nowrap !important;color:#ffffff !important;text-decoration:none !important;
+  font-size:15px !important;font-weight:700 !important;line-height:1.25 !important;
+  padding:2px 6px !important;min-height:0 !important;
+}
+body .site-header .site-header__phones a:hover{color:#7dd3fc !important}
+
+@media (max-width:1024px){
+  body .site-header .header-main{flex-wrap:wrap !important;justify-content:space-between !important;padding:8px 14px !important;gap:6px 12px !important}
+  body .site-header .site-header__logo{font-size:19px !important}
+  body .site-header .site-header__phones{margin-left:auto !important;flex-direction:row !important;gap:14px !important;align-items:center !important}
+  body .site-header .site-header__phones a{font-size:14px !important}
+  body .site-header .site-nav{order:3 !important;flex:1 1 100% !important}
+  body .site-header .site-nav ul{flex-wrap:nowrap !important;justify-content:center !important;overflow-x:auto !important;-webkit-overflow-scrolling:touch !important;padding-bottom:2px !important}
+  body .site-header .site-nav a{font-size:13px !important;padding:7px 12px !important}
+}
+@media (max-width:640px){
+  body .site-header .header-main{flex-direction:column !important;align-items:center !important;justify-content:center !important;gap:4px !important;padding:8px 10px !important}
+  body .site-header .site-header__logo{order:1 !important;font-size:18px !important}
+  body .site-header .site-header__phones{order:2 !important;margin-left:0 !important;flex-direction:row !important;gap:16px !important;justify-content:center !important}
+  body .site-header .site-header__phones a{font-size:13px !important;padding:2px 4px !important}
+  body .site-header .site-nav{order:3 !important;flex:none !important;width:100% !important}
+  body .site-header .site-nav ul{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto !important;-webkit-overflow-scrolling:touch !important;gap:6px !important;padding:2px 2px 4px !important}
+  body .site-header .site-nav a{font-size:13px !important;padding:7px 12px !important}
+}
+
+/* UA header article pages (Kim 2026-12-14): article bundle CSS must not override the unified header */
+body .site-header{position:sticky !important;top:0 !important;z-index:1000 !important}
