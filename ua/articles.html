@@ -126,7 +126,11 @@ main>.cw-block{max-width:1000px;margin-inline:auto;padding-inline:20px;box-sizin
 main>.cw-block>p{max-width:760px;margin-inline:auto}
 main>.trust-banner{max-width:1000px;margin-inline:auto}
 main>.trust-banner p{max-width:760px;margin-inline:auto}
-body .site-header .site-nav a{border-radius:999px !important}</style>
+body .site-header .site-nav a{border-radius:999px !important}body .site-header .header-main{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1200px;margin:0 auto;padding:12px 20px}
+body .site-header .site-nav ul{display:flex;flex-wrap:nowrap;justify-content:center;gap:6px;margin:0;padding:0;list-style:none}
+@media(max-width:1024px){body .site-header .header-main{flex-wrap:wrap;justify-content:center;gap:6px 16px;padding:10px 14px}body .site-header .site-nav{order:3;flex:1 1 100%}body .site-header .site-nav ul{flex-wrap:wrap}body .site-header .site-header__phones{flex-direction:row;gap:14px}}
+@media(max-width:640px){body .site-header .header-main{flex-direction:column;align-items:center;gap:4px}body .site-header .site-nav{order:3}}
+</style>
 <link rel="stylesheet" href="../css/b/22c851a929.min.css?v=2">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
