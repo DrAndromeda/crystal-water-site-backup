@@ -300,3 +300,15 @@ iframe{max-width:100%!important}
 .cw-table-wrap table{width:max-content;min-width:100%}
 .item-page p,.item-page li,.item-page summary,.item-page td{overflow-wrap:anywhere;word-break:break-word}
 @media (max-width:768px){.footer-col{display:flex!important;flex-wrap:wrap!important;gap:6px 14px!important}.footer-col a{flex:0 1 auto!important}footer.site-footer div[style*="display:flex"]{flex-wrap:wrap!important}}
+/* cw-home-text-fix (Kim 2026-12-14 "нет текста"): floated product cards collapsed
+   #bottle_price/#conteiner_content (height 0); following #content floated below all
+   cards and H1 landed at y=2315px. Contain the floats so text follows cards. */
+#bottle_price::after,#conteiner_content::after{content:"";display:block;clear:both}
+/* cw-home-text-fix mobile: legacy .ju{display:none} hid the 3-col quality table on
+   phones (Kim 2026-12-14 "нет текста"). Show it stacked; keep other .ju hidden only
+   where it is decorative (pi/hr), table text stays visible. */
+@media (max-width:768px){
+  .item-page table.ju{display:table !important;width:100% !important}
+  .item-page table.ju>tbody>tr{display:block !important}
+  .item-page table.ju>tbody>tr>td{display:block !important;width:100% !important;box-sizing:border-box !important;padding:6px 0 !important}
+}
