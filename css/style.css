@@ -226,3 +226,9 @@ div#menu_site ul.joomla-nav li.item-lang a{
 div#menu_site ul.joomla-nav li.item-lang a:hover{color:#7dd3fc !important;background:transparent !important}
 
 div#menu_site ul.joomla-nav li.item-lang{margin-top:-5px}
+
+/* RU header readable phones (Kim 2026-12-13): dark header text must be light */
+div#header, div#header p, div#header a, div#header li, div#header span{color:#ffffff !important}
+div#menu_site ul.joomla-nav li a{color:#ffffff !important}
+div#menu_site ul.joomla-nav li#current a{color:#08458f !important}
+div#menu_site ul.joomla-nav li.item-lang a{color:#38bdf8 !important}
