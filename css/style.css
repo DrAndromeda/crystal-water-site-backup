@@ -247,3 +247,8 @@ div#menu_site ul.joomla-nav li.item-lang, div#menu_site ul.joomla-nav li.item-la
   div.logo img{max-width:55vw !important;height:auto !important}
   body{overflow-x:hidden}
 }
+
+@media (max-width:1024px){
+  div#menu_site ul.joomla-nav{width:auto !important;max-width:100% !important;height:auto !important}
+  div#page_nav{width:auto !important;max-width:100% !important}
+}
