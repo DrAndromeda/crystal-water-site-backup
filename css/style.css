@@ -413,3 +413,37 @@ body:has(#bottle_price) #main_center{display:contents !important}
 body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
 body:has(#bottle_price) #conteiner_content{order:5 !important}
 body:has(#bottle_price) .vcard > #footer{order:6 !important}
+
+/* cw-top-restore (Kim 2026-12-14 "меню телефоны должны быть сверху как было"):
+   flex reorder on .vcard sank header/menu below cards. Restore document flow
+   at top: header, menu first; cards then text via order ONLY between
+   bottle_price and conteiner (both inside flow below menu). */
+body:has(#bottle_price) .vcard{display:block !important}
+body:has(#bottle_price) #main{display:block !important}
+body:has(#bottle_price) #main_center{display:block !important}
+
+/* Natural DOM order in tpl3 after text-restore: header, menu, news,
+   conteiner(text), bottle(cards). Visual archive order needs cards before
+   text but AFTER menu: use flex on #main_center only (header/menu inside it). */
+div#main_center:has(> #conteiner_content){display:flex !important;flex-direction:column !important}
+div#main_center:has(> #conteiner_content) > #header{order:0 !important}
+div#main_center:has(> #conteiner_content) > #menu_site{order:1 !important}
+div#main_center:has(> #conteiner_content) > #news_and_articles{order:2 !important}
+div#main_center:has(> #conteiner_content) > #conteiner_content{order:4 !important}
+div#bottle_price{order:3 !important}
+
+/* cw-top-restore2 (Kim 2026-12-14): header+menu now on top (block flow).
+   Cards must sit between menu and text: conteiner is inside #main_center;
+   bottle is .vcard child after #main in DOM. Use flex on .vcard with
+   #main order 5, bottle order 4, BUT #main_center children (header/menu)
+   must stay above cards: give #main display:contents so header/menu become
+   .vcard flex items with order 0/1, conteiner order 5 via #main_center contents. */
+body:has(#bottle_price) .vcard{display:flex !important;flex-direction:column !important}
+body:has(#bottle_price) #main{display:contents !important}
+body:has(#bottle_price) #main_center{display:contents !important}
+body:has(#bottle_price) #header{order:0 !important}
+body:has(#bottle_price) #menu_site{order:1 !important}
+body:has(#bottle_price) #news_and_articles{order:2 !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:3 !important}
+body:has(#bottle_price) #conteiner_content{order:4 !important}
+body:has(#bottle_price) .vcard > #footer{order:5 !important}
