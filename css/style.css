@@ -327,3 +327,19 @@ iframe{max-width:100%!important}
 .cw-art-card span{display:block;padding:10px 12px 12px;color:#123a5c;font-weight:700;line-height:1.35}
 @media (max-width:768px){.cw-art-grid{grid-template-columns:1fr 1fr;gap:12px}.cw-art-card img{height:110px}}
 @media (max-width:420px){.cw-art-grid{grid-template-columns:1fr}}
+
+/* cw-krivo-fix (Kim 2026-12-14 "криво"): stable-1 desktop 980px shell must shrink
+   to the viewport (was overflow 620px @390, 242px @768, cards escaping the
+   centered column at >=1280px). Center shell + bottle cards; mobile menu wraps. */
+div#main_center{max-width:980px !important;width:100% !important}
+div#bottle_price{max-width:980px !important;margin-left:auto !important;margin-right:auto !important;overflow:hidden}
+@media (max-width:1024px){
+  div#header{width:100% !important;max-width:980px !important}
+  div#menu_site ul.joomla-nav{flex-wrap:wrap !important;height:auto !important;justify-content:center !important}
+  div#menu_site ul.joomla-nav li{float:none !important}
+  div#conteiner_content,div#content{width:100% !important;float:none !important}
+}
+@media (max-width:768px){
+  div#bottle1,div#bottle2,div#bottle3{float:none !important;margin-left:auto !important;margin-right:auto !important;max-width:340px !important;width:calc(100vw - 48px) !important}
+  div#bottle2{width:calc(100vw - 48px) !important}
+}
