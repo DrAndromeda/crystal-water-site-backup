@@ -343,3 +343,25 @@ div#bottle_price{max-width:980px !important;margin-left:auto !important;margin-r
   div#bottle1,div#bottle2,div#bottle3{float:none !important;margin-left:auto !important;margin-right:auto !important;max-width:340px !important;width:calc(100vw - 48px) !important}
   div#bottle2{width:calc(100vw - 48px) !important}
 }
+
+/* cw-stable-order (Kim 2026-12-14): stable-1 home order = bottle cards first,
+   then text block. Template currently renders text first; reorder visually. */
+div#main_center:has(> #bottle_price){display:flex !important;flex-direction:column !important}
+div#main_center:has(> #bottle_price) > #header{order:0}
+div#main_center:has(> #bottle_price) > #menu_site{order:1}
+div#main_center:has(> #bottle_price) > #news_and_articles{order:2}
+div#main_center:has(> #bottle_price) > #bottle_price{order:3 !important}
+div#main_center:has(> #bottle_price) > #conteiner_content{order:4 !important}
+div#main_center:has(> #bottle_price) > #footer{order:5}
+
+/* cw-stable-order2 (Kim 2026-12-14): bottle_price is sibling inside .vcard
+   (conteiner then bottle in DOM after text-first move). Flex .vcard children:
+   header, menu, news, bottle, conteiner, footer. */
+body:has(#bottle_price) .vcard{display:flex !important;flex-direction:column !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
+body:has(#bottle_price) .vcard > #conteiner_content{order:5 !important}
+
+/* cw-stable-order3 (Kim 2026-12-14): bottle_price is direct child of .vcard,
+   sibling of #main (which wraps conteiner). Flex .vcard: main(5) after bottle(4). */
+body:has(#bottle_price) .vcard > #main{order:5 !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
