@@ -371,3 +371,9 @@ body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
 body:has(#bottle_price) .vcard{display:block !important}
 body:has(#bottle_price) .vcard > #bottle_price{order:0 !important}
 body:has(#bottle_price) .vcard > #main{order:0 !important}
+
+/* cw-phone-color (Kim 2026-12-14 "телефоны белого цвета сверху, не видно"):
+   late header rules painted ALL header text white; on the light stable header
+   the phones disappeared. Phones must be dark blue like Stable-1. Footer/menu
+   white-on-dark rules untouched. */
+div#header a[href^="tel:"],div#Contacts a.tel{color:#123a5c !important}
