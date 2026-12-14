@@ -383,3 +383,9 @@ div#header a[href^="tel:"],div#Contacts a.tel{color:#123a5c !important}
 body:has(#bottle_price) .vcard{display:flex !important;flex-direction:column !important}
 body:has(#bottle_price) .vcard > #main{order:5 !important}
 body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
+
+/* cw-bottle-center (Kim 2026-12-14 screenshot): bottle cards glued left (x=22)
+   while text column is centered. Center the 980px bottle row on desktop too. */
+@media (min-width:769px){
+  div#bottle_price{width:980px !important;max-width:980px !important;margin-left:auto !important;margin-right:auto !important}
+}
