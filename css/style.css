@@ -389,3 +389,27 @@ body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
 @media (min-width:769px){
   div#bottle_price{width:980px !important;max-width:980px !important;margin-left:auto !important;margin-right:auto !important}
 }
+
+/* cw-archive-order2 (Kim 2026-12-14 screenshot): bottle flex lifted cards ABOVE
+   the header (order 4 < default 0 of #main wrapper). Explicit full order:
+   head-inner(header+menu+news inside #main) stays first via #main order 1,
+   cards 2, footer 3 — visual sequence header>menu>cards>text>footer. */
+body:has(#bottle_price) .vcard > #main{order:1 !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:2 !important}
+body:has(#bottle_price) .vcard > #footer{order:3 !important}
+
+/* cw-archive-order4 (Kim 2026-12-14): real fix — .vcard stays block;
+   #main_center becomes flex column; conteiner order 5; bottle stays in flow
+   AFTER #main in DOM would still be after text... therefore instead move
+   bottle visually BEFORE conteiner by making .vcard flex and #main order 3
+   with #main_center children header(0) menu(1) news(2) conteiner(5):
+   bottle(4) sits between #main-start.. no. Simplest robust: hide DOM bottle
+   and clone-position is fragile. Use flex on .vcard with #main order 5 and
+   bottle order 4, PLUS #main_center display:contents so header/menu/news
+   participate as .vcard flex items in natural order before bottle. */
+body:has(#bottle_price) .vcard{display:flex !important;flex-direction:column !important}
+body:has(#bottle_price) #main{display:contents !important}
+body:has(#bottle_price) #main_center{display:contents !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
+body:has(#bottle_price) #conteiner_content{order:5 !important}
+body:has(#bottle_price) .vcard > #footer{order:6 !important}
