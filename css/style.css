@@ -365,3 +365,9 @@ body:has(#bottle_price) .vcard > #conteiner_content{order:5 !important}
    sibling of #main (which wraps conteiner). Flex .vcard: main(5) after bottle(4). */
 body:has(#bottle_price) .vcard > #main{order:5 !important}
 body:has(#bottle_price) .vcard > #bottle_price{order:4 !important}
+
+/* cw-normal-order (Kim 2026-12-14 "только что была нормальная"): cancel stable-order
+   flex reorder — text block first (as it was just before), cards after. */
+body:has(#bottle_price) .vcard{display:block !important}
+body:has(#bottle_price) .vcard > #bottle_price{order:0 !important}
+body:has(#bottle_price) .vcard > #main{order:0 !important}
